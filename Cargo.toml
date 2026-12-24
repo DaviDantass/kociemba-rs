@@ -1,0 +1,12 @@
+[package]
+name = "kociemba-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Rubik's Cube solver and random-state scrambler based on Kociemba's two-phase algorithm"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+# Table generation is far too slow unoptimized; overflow checks stay on in tests.
+[profile.test]
+opt-level = 2

@@ -1,0 +1,6 @@
+/target/
+*.table
+.idea/
+.vscode/
+.env
+.env.*
